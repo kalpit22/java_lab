@@ -10,7 +10,7 @@ public class MergeSort {
         mergeSort(values, buffer, 0, values.length - 1);
     }
 
-    private static void mergeSort(int[] values, int[] buffer, int left, int right) {
+   public static void mergeSort(int[] values, int[] buffer, int left, int right) {
         if (left >= right) {
             return;
         }
@@ -21,7 +21,7 @@ public class MergeSort {
         merge(values, buffer, left, middle, right);
     }
 
-    private static void merge(int[] values, int[] buffer, int left, int middle, int right) {
+public static void merge(int[] values, int[] buffer, int left, int middle, int right) {
         int i = left;
         int j = middle + 1;
         int k = left;
