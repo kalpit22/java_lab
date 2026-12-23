@@ -1,31 +1,29 @@
 # Java Lab
 
-A collection of Java practice programs for data structures and algorithms.
+A collection of Java programs written while practising data structures and algorithms.
 
 ## Programs
 
-| File | Topic | Notes |
-| --- | --- | --- |
-| `Main.java` | Doubly linked list | Builds a list and traverses it forward. |
-| `MergeSort.java` | Divide and conquer | Sorts an integer array using merge sort. |
+- `Q1_DoublyLinkedList.java` to `Q10.java`: doubly linked list operations
+- `Q11.java`: browser history using a doubly linked list
+- `Q12.java` to `Q18.java`: circular singly linked list operations
+- `Q19.java`: circular doubly linked list insertion
+- `Q20.java`: Josephus problem using a circular linked list
+- `MergeSort.java`: merge sort
+- `Main.java`: basic linked list practice
 
-## Run a program
+## Run
 
-Install a JDK, then run:
+Compile and run the file for the question you want. For example:
 
 ```bash
-javac MergeSort.java
-java MergeSort
+javac Q2.java
+java Q2
 ```
 
-Expected output:
+Each question file has its own class and reads input from standard input.
 
-```text
-[3, 9, 10, 27, 38, 43, 82]
-```
+## Requirements
 
-## Merge sort complexity
-
-- Best, average, and worst-case time: **O(n log n)**
-- Auxiliary space: **O(n)**
-- The implementation is stable because equal elements are taken from the left half first.
+- Java JDK
+- A terminal or Java IDE
