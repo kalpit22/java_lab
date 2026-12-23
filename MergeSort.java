@@ -1,11 +1,6 @@
 import java.util.Arrays;
 
-/**
- * Demonstrates merge sort for integer arrays.
- *
- * Time complexity: O(n log n) in all cases.
- * Auxiliary space: O(n).
- */
+
 public class MergeSort {
     public static void sort(int[] values) {
         if (values == null || values.length < 2) {
